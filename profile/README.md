@@ -6,7 +6,7 @@ If you have any questions or comments please contact us at support@openmoq.org o
 
 ## Relay
 
-- [moqx](https://github.com/openmoq/moqx) - The OpenMOQ relay
+- [moqx](https://github.com/openmoq/moqx) - The OpenMOQ relay: C++ relay server for Media over QUIC Transport (MoQT), over QUIC and WebTransport
   - [moxygen](https://github.com/openmoq/moxygen) - OpenMOQ moxygen fork (consumed by moqx)
   - [picoquic](https://github.com/openmoq/picoquic) - OpenMOQ picoquic fork (consumed by moqx)
 

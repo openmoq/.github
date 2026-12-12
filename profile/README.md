@@ -1,7 +1,7 @@
 # Welcome to OpenMOQ
 
 We have lots of great repos for you to explore, below is a short guide what you can find here.  
-For more information on OpenMOQ please visit our website: [openmoq.org](openmoq.org)  
+For more information on OpenMOQ please visit our website: [openmoq.org](https://openmoq.org)  
 If you have any questions or comments please contact us at support@openmoq.org or reach out the contributors directly.
 
 ## Relay
@@ -23,7 +23,7 @@ If you have any questions or comments please contact us at support@openmoq.org o
 - [moq5](https://github.com/openmoq/moq5) - Sans-I/O MoQ Transport library in C
 - [moq-playa](https://github.com/openmoq/moq-playa) - MOQ reference implementation in TypeScript
 - [aiomoqt](https://github.com/openmoq/aiomoqt) - OpenMOQ aiomoqt fork - Python MOQT client/server package built on aiopquic
-  - [aioquic](https://github.com/openmoq/aiopquic) - OpenMOQ aiopquic fork - Python/Cython binding to picoquic
+  - [aiopquic](https://github.com/openmoq/aiopquic) - OpenMOQ aiopquic fork - Python/Cython binding to picoquic
 
 ## Test tools
 
